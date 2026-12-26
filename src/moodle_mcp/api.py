@@ -1,7 +1,7 @@
 import re
 from collections import defaultdict
 from datetime import datetime, timedelta, timezone
-from typing_extensions import TypedDict
+from typing_extensions import NotRequired, TypedDict
 
 from glom import Coalesce, glom
 
@@ -61,7 +61,7 @@ class Assignment(TypedDict):
     name: str
     duedate: int
     cutoffdate: int
-    intro: str | None
+    intro: NotRequired[str | None]
     courseid: int
     coursename: str
 

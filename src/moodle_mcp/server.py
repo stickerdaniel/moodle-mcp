@@ -105,9 +105,13 @@ def get_course_content(courseid: int) -> list[api.CourseSection]:
 
 
 @mcp.tool()
-def get_assignments(courseids: list[int] | None = None) -> list[api.Assignment]:
-    """Get assignments for courses. Optionally filter by course IDs. Returns all enrolled courses' assignments if no course IDs are provided."""
-    return api.get_assignments(courseids)
+def get_assignments(courseids: list[int] | None = None, include_intro: bool = False) -> list[api.Assignment]:
+    """Get assignments for courses. Optionally filter by course IDs. Returns all enrolled courses' assignments if no course IDs are provided. include_intro adds the description."""
+    assignments = api.get_assignments(courseids)
+    if not include_intro:
+        for assignment in assignments:
+            assignment.pop("intro", None)
+    return assignments
 
 
 @mcp.tool()

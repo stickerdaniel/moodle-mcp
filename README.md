@@ -39,7 +39,7 @@ The server exposes the following tools.
 
 | Tool | Description |
 | --- | --- |
-| `get_assignments` | Get assignments for courses, optionally filtered by course IDs |
+| `get_assignments` | Get assignments for courses, optionally filtered by course IDs and with their descriptions |
 | `get_assignment_status` | Get submission and grading status for a specific assignment |
 | `get_upcoming_deadlines` | Get upcoming assignment deadlines across all courses, sorted by due date |
 | `get_overdue_assignments` | Get unsubmitted assignments past their due date, most overdue first |
