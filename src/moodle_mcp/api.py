@@ -621,6 +621,9 @@ def _get_course_grades_overview() -> list[CourseGrade]:
     return result
 
 
+_UNNAMED_GRADE_ITEMS = {"course": "Course total", "category": "Category total"}
+
+
 def _get_course_grades_detail(courseid: int) -> list[GradeItem]:
     user_id = _get_user_id()
     data = get_moodle_api_data(
@@ -642,6 +645,8 @@ def _get_course_grades_detail(courseid: int) -> list[GradeItem]:
         itemname = item.get("itemname", "")
         if isinstance(itemname, dict):
             itemname = itemname.get("value", "")
+        if itemname is None:
+            itemname = _UNNAMED_GRADE_ITEMS.get(item.get("itemtype"), "")
 
         result.append(
             {
