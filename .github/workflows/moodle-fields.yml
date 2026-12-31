@@ -1,0 +1,33 @@
+name: Moodle fields
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  compare:
+    name: Moodle ${{ matrix.version }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - version: "4.5"
+            tag: v4.5.9
+          - version: "5.3"
+            tag: v5.3.2
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          repository: moodle/moodle
+          ref: ${{ matrix.tag }}
+          path: moodle
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v10.4.2
+      - name: List the fields that are not shown or break a tool
+        run: uv run python scripts/moodle_fields/check.py moodle > scripts/moodle_fields/${{ matrix.version }}.txt
+      - name: Compare with the committed list
+        run: git diff --exit-code

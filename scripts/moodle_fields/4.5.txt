@@ -1,0 +1,374 @@
+gradereport_overview_get_course_grades grades[].rank: any value breaks get_grades
+core_calendar_get_calendar_upcoming_view events[].description: null breaks daily_briefing, get_upcoming_events
+core_calendar_get_calendar_upcoming_view events[].description: missing breaks get_upcoming_events
+core_calendar_get_calendar_upcoming_view events[].descriptionformat: not shown
+core_calendar_get_calendar_upcoming_view events[].location: not shown
+core_calendar_get_calendar_upcoming_view events[].categoryid: not shown
+core_calendar_get_calendar_upcoming_view events[].groupid: not shown
+core_calendar_get_calendar_upcoming_view events[].userid: not shown
+core_calendar_get_calendar_upcoming_view events[].repeatid: not shown
+core_calendar_get_calendar_upcoming_view events[].eventcount: not shown
+core_calendar_get_calendar_upcoming_view events[].component: not shown
+core_calendar_get_calendar_upcoming_view events[].modulename: not shown
+core_calendar_get_calendar_upcoming_view events[].activityname: not shown
+core_calendar_get_calendar_upcoming_view events[].activitystr: not shown
+core_calendar_get_calendar_upcoming_view events[].instance: not shown
+core_calendar_get_calendar_upcoming_view events[].eventtype: not shown
+core_calendar_get_calendar_upcoming_view events[].timestart: not shown
+core_calendar_get_calendar_upcoming_view events[].timeduration: not shown
+core_calendar_get_calendar_upcoming_view events[].timesort: not shown
+core_calendar_get_calendar_upcoming_view events[].timeusermidnight: not shown
+core_calendar_get_calendar_upcoming_view events[].visible: not shown
+core_calendar_get_calendar_upcoming_view events[].timemodified: not shown
+core_calendar_get_calendar_upcoming_view events[].overdue: not shown
+core_calendar_get_calendar_upcoming_view events[].icon: not shown
+core_calendar_get_calendar_upcoming_view events[].category: not shown
+core_calendar_get_calendar_upcoming_view events[].course: not shown
+core_calendar_get_calendar_upcoming_view events[].subscription: not shown
+core_calendar_get_calendar_upcoming_view events[].canedit: not shown
+core_calendar_get_calendar_upcoming_view events[].candelete: not shown
+core_calendar_get_calendar_upcoming_view events[].deleteurl: not shown
+core_calendar_get_calendar_upcoming_view events[].editurl: not shown
+core_calendar_get_calendar_upcoming_view events[].viewurl: not shown
+core_calendar_get_calendar_upcoming_view events[].formattedlocation: not shown
+core_calendar_get_calendar_upcoming_view events[].isactionevent: not shown
+core_calendar_get_calendar_upcoming_view events[].iscourseevent: not shown
+core_calendar_get_calendar_upcoming_view events[].iscategoryevent: not shown
+core_calendar_get_calendar_upcoming_view events[].groupname: not shown
+core_calendar_get_calendar_upcoming_view events[].normalisedeventtype: not shown
+core_calendar_get_calendar_upcoming_view events[].normalisedeventtypetext: not shown
+core_calendar_get_calendar_upcoming_view events[].action: not shown
+core_calendar_get_calendar_upcoming_view events[].purpose: not shown
+core_calendar_get_calendar_upcoming_view events[].branded: not shown
+core_calendar_get_calendar_upcoming_view events[].islastday: not shown
+core_calendar_get_calendar_upcoming_view events[].mindaytimestamp: not shown
+core_calendar_get_calendar_upcoming_view events[].mindayerror: not shown
+core_calendar_get_calendar_upcoming_view events[].maxdaytimestamp: not shown
+core_calendar_get_calendar_upcoming_view events[].maxdayerror: not shown
+core_calendar_get_calendar_upcoming_view events[].draggable: not shown
+core_calendar_get_calendar_upcoming_view defaulteventcontext: not shown
+core_calendar_get_calendar_upcoming_view filter_selector: not shown
+core_calendar_get_calendar_upcoming_view courseid: not shown
+core_calendar_get_calendar_upcoming_view categoryid: not shown
+core_calendar_get_calendar_upcoming_view isloggedin: not shown
+core_calendar_get_calendar_upcoming_view date: not shown
+core_webservice_get_site_info sitename: not shown
+core_webservice_get_site_info username: not shown
+core_webservice_get_site_info firstname: not shown
+core_webservice_get_site_info lastname: not shown
+core_webservice_get_site_info fullname: not shown
+core_webservice_get_site_info lang: not shown
+core_webservice_get_site_info userid: not shown
+core_webservice_get_site_info siteurl: not shown
+core_webservice_get_site_info userpictureurl: not shown
+core_webservice_get_site_info functions: not shown
+core_webservice_get_site_info downloadfiles: not shown
+core_webservice_get_site_info uploadfiles: not shown
+core_webservice_get_site_info release: not shown
+core_webservice_get_site_info version: not shown
+core_webservice_get_site_info mobilecssurl: not shown
+core_webservice_get_site_info advancedfeatures: not shown
+core_webservice_get_site_info usercanmanageownfiles: not shown
+core_webservice_get_site_info userquota: not shown
+core_webservice_get_site_info usermaxuploadfilesize: not shown
+core_webservice_get_site_info userhomepage: not shown
+core_webservice_get_site_info userhomepageurl: not shown
+core_webservice_get_site_info userprivateaccesskey: not shown
+core_webservice_get_site_info siteid: not shown
+core_webservice_get_site_info sitecalendartype: not shown
+core_webservice_get_site_info usercalendartype: not shown
+core_webservice_get_site_info userissiteadmin: not shown
+core_webservice_get_site_info theme: not shown
+core_webservice_get_site_info limitconcurrentlogins: not shown
+core_webservice_get_site_info usersessionscount: not shown
+core_webservice_get_site_info policyagreed: not shown
+core_enrol_get_users_courses [].id: null breaks get_course_progress, get_my_courses, semester_dashboard, weekly_review
+core_enrol_get_users_courses [].shortname: null breaks get_my_courses, semester_dashboard
+core_enrol_get_users_courses [].fullname: null breaks daily_briefing, get_course_announcements, get_course_health, get_course_progress, get_grades, get_my_courses, get_recent_activity, semester_dashboard, weekly_review
+core_enrol_get_users_courses [].displayname: not shown
+core_enrol_get_users_courses [].enrolledusercount: not shown
+core_enrol_get_users_courses [].idnumber: not shown
+core_enrol_get_users_courses [].visible: not shown
+core_enrol_get_users_courses [].summary: not shown
+core_enrol_get_users_courses [].summaryformat: not shown
+core_enrol_get_users_courses [].format: null breaks get_my_courses
+core_enrol_get_users_courses [].courseimage: not shown
+core_enrol_get_users_courses [].showgrades: not shown
+core_enrol_get_users_courses [].lang: not shown
+core_enrol_get_users_courses [].enablecompletion: not shown
+core_enrol_get_users_courses [].completionhascriteria: not shown
+core_enrol_get_users_courses [].completionusertracked: not shown
+core_enrol_get_users_courses [].category: null breaks get_my_courses
+core_enrol_get_users_courses [].completed: not shown
+core_enrol_get_users_courses [].startdate: null breaks get_my_courses
+core_enrol_get_users_courses [].enddate: null breaks get_my_courses
+core_enrol_get_users_courses [].marker: not shown
+core_enrol_get_users_courses [].lastaccess: not shown
+core_enrol_get_users_courses [].isfavourite: not shown
+core_enrol_get_users_courses [].hidden: not shown
+core_enrol_get_users_courses [].overviewfiles: not shown
+core_enrol_get_users_courses [].showactivitydates: not shown
+core_enrol_get_users_courses [].showcompletionconditions: not shown
+core_enrol_get_users_courses [].timemodified: not shown
+core_course_search_courses total: null breaks search_courses
+core_course_search_courses courses[].id: null breaks search_courses
+core_course_search_courses courses[].fullname: null breaks search_courses
+core_course_search_courses courses[].displayname: not shown
+core_course_search_courses courses[].shortname: null breaks search_courses
+core_course_search_courses courses[].courseimage: not shown
+core_course_search_courses courses[].categoryid: null breaks search_courses
+core_course_search_courses courses[].categoryname: null breaks search_courses
+core_course_search_courses courses[].sortorder: not shown
+core_course_search_courses courses[].summary: null breaks search_courses
+core_course_search_courses courses[].summaryformat: not shown
+core_course_search_courses courses[].summaryfiles: not shown
+core_course_search_courses courses[].overviewfiles: not shown
+core_course_search_courses courses[].showactivitydates: not shown
+core_course_search_courses courses[].showcompletionconditions: not shown
+core_course_search_courses courses[].contacts: not shown
+core_course_search_courses courses[].customfields: not shown
+core_enrol_get_course_enrolment_methods [].id: null breaks get_course_enrolment_methods
+core_enrol_get_course_enrolment_methods [].courseid: null breaks get_course_enrolment_methods
+core_enrol_get_course_enrolment_methods [].type: null breaks get_course_enrolment_methods
+core_enrol_get_course_enrolment_methods [].name: null breaks get_course_enrolment_methods
+core_enrol_get_course_enrolment_methods [].status: null breaks get_course_enrolment_methods
+core_enrol_get_course_enrolment_methods [].wsfunction: not shown
+enrol_self_get_instance_info id: null breaks get_self_enrolment_info
+enrol_self_get_instance_info courseid: null breaks get_self_enrolment_info
+enrol_self_get_instance_info type: null breaks get_self_enrolment_info
+enrol_self_get_instance_info name: null breaks get_self_enrolment_info
+enrol_self_get_instance_info status: null breaks get_self_enrolment_info
+enrol_self_get_instance_info enrolpassword: not shown
+enrol_self_enrol_user status: null breaks self_enrol_course
+core_course_get_contents [].id: not shown
+core_course_get_contents [].name: null breaks get_course_content, list_course_files
+core_course_get_contents [].visible: null breaks get_course_content
+core_course_get_contents [].section: null breaks get_course_content
+core_course_get_contents [].section: missing breaks get_course_content, search_course_materials
+core_course_get_contents [].hiddenbynumsections: not shown
+core_course_get_contents [].uservisible: null breaks get_course_content
+core_course_get_contents [].availabilityinfo: not shown
+core_course_get_contents [].modules[].id: null breaks get_course_content, list_course_files
+core_course_get_contents [].modules[].name: null breaks get_course_content, list_course_files
+core_course_get_contents [].modules[].contextid: not shown
+core_course_get_contents [].modules[].visible: not shown
+core_course_get_contents [].modules[].uservisible: not shown
+core_course_get_contents [].modules[].availabilityinfo: not shown
+core_course_get_contents [].modules[].visibleoncoursepage: not shown
+core_course_get_contents [].modules[].modicon: not shown
+core_course_get_contents [].modules[].modname: null breaks find_relevant_materials, get_course_content
+core_course_get_contents [].modules[].purpose: not shown
+core_course_get_contents [].modules[].branded: not shown
+core_course_get_contents [].modules[].modplural: not shown
+core_course_get_contents [].modules[].availability: not shown
+core_course_get_contents [].modules[].indent: not shown
+core_course_get_contents [].modules[].onclick: not shown
+core_course_get_contents [].modules[].afterlink: not shown
+core_course_get_contents [].modules[].activitybadge: not shown
+core_course_get_contents [].modules[].customdata: not shown
+core_course_get_contents [].modules[].noviewlink: not shown
+core_course_get_contents [].modules[].completion: not shown
+core_course_get_contents [].modules[].completiondata: not shown
+core_course_get_contents [].modules[].downloadcontent: not shown
+core_course_get_contents [].modules[].dates: not shown
+core_course_get_contents [].modules[].groupmode: not shown
+core_course_get_contents [].modules[].contents[].filename: null breaks list_course_files, search_course_materials
+core_course_get_contents [].modules[].contents[].filepath: null breaks list_course_files
+core_course_get_contents [].modules[].contents[].filesize: null breaks list_course_files
+core_course_get_contents [].modules[].contents[].timecreated: not shown
+core_course_get_contents [].modules[].contents[].timemodified: null breaks list_course_files
+core_course_get_contents [].modules[].contents[].sortorder: not shown
+core_course_get_contents [].modules[].contents[].mimetype: null breaks list_course_files
+core_course_get_contents [].modules[].contents[].isexternalfile: not shown
+core_course_get_contents [].modules[].contents[].repositorytype: not shown
+core_course_get_contents [].modules[].contents[].userid: not shown
+core_course_get_contents [].modules[].contents[].author: not shown
+core_course_get_contents [].modules[].contents[].license: not shown
+core_course_get_contents [].modules[].contentsinfo: not shown
+mod_assign_get_assignments courses[].id: null breaks get_assignments
+mod_assign_get_assignments courses[].fullname: null breaks analyze_assignment, create_implementation_plan, decompose_task, extract_assignment_requirements, find_relevant_materials, get_actionable_tasks, get_assignments, get_overdue_assignments, get_study_load
+mod_assign_get_assignments courses[].shortname: not shown
+mod_assign_get_assignments courses[].timemodified: not shown
+mod_assign_get_assignments courses[].assignments[].id: null breaks analyze_assignment, create_implementation_plan, decompose_task, extract_assignment_requirements, find_relevant_materials, get_actionable_tasks, get_assignments, get_overdue_assignments
+mod_assign_get_assignments courses[].assignments[].cmid: not shown
+mod_assign_get_assignments courses[].assignments[].course: not shown
+mod_assign_get_assignments courses[].assignments[].name: null breaks analyze_assignment, create_implementation_plan, decompose_task, extract_assignment_requirements, find_relevant_materials, get_actionable_tasks, get_assignments, get_overdue_assignments
+mod_assign_get_assignments courses[].assignments[].nosubmissions: not shown
+mod_assign_get_assignments courses[].assignments[].submissiondrafts: not shown
+mod_assign_get_assignments courses[].assignments[].sendnotifications: not shown
+mod_assign_get_assignments courses[].assignments[].sendlatenotifications: not shown
+mod_assign_get_assignments courses[].assignments[].sendstudentnotifications: not shown
+mod_assign_get_assignments courses[].assignments[].duedate: null breaks analyze_assignment, create_implementation_plan, decompose_task, extract_assignment_requirements, get_actionable_tasks, get_assignments, get_course_health, get_overdue_assignments, get_study_load, get_upcoming_deadlines
+mod_assign_get_assignments courses[].assignments[].allowsubmissionsfromdate: not shown
+mod_assign_get_assignments courses[].assignments[].grade: not shown
+mod_assign_get_assignments courses[].assignments[].timemodified: not shown
+mod_assign_get_assignments courses[].assignments[].completionsubmit: not shown
+mod_assign_get_assignments courses[].assignments[].cutoffdate: null breaks get_assignments
+mod_assign_get_assignments courses[].assignments[].gradingduedate: not shown
+mod_assign_get_assignments courses[].assignments[].teamsubmission: not shown
+mod_assign_get_assignments courses[].assignments[].requireallteammemberssubmit: not shown
+mod_assign_get_assignments courses[].assignments[].teamsubmissiongroupingid: not shown
+mod_assign_get_assignments courses[].assignments[].blindmarking: not shown
+mod_assign_get_assignments courses[].assignments[].hidegrader: not shown
+mod_assign_get_assignments courses[].assignments[].revealidentities: not shown
+mod_assign_get_assignments courses[].assignments[].attemptreopenmethod: not shown
+mod_assign_get_assignments courses[].assignments[].maxattempts: not shown
+mod_assign_get_assignments courses[].assignments[].markingworkflow: not shown
+mod_assign_get_assignments courses[].assignments[].markingallocation: not shown
+mod_assign_get_assignments courses[].assignments[].markinganonymous: not shown
+mod_assign_get_assignments courses[].assignments[].requiresubmissionstatement: not shown
+mod_assign_get_assignments courses[].assignments[].preventsubmissionnotingroup: not shown
+mod_assign_get_assignments courses[].assignments[].submissionstatement: not shown
+mod_assign_get_assignments courses[].assignments[].submissionstatementformat: not shown
+mod_assign_get_assignments courses[].assignments[].configs: not shown
+mod_assign_get_assignments courses[].assignments[].introformat: not shown
+mod_assign_get_assignments courses[].assignments[].introfiles: not shown
+mod_assign_get_assignments courses[].assignments[].introattachments: not shown
+mod_assign_get_assignments courses[].assignments[].activity: not shown
+mod_assign_get_assignments courses[].assignments[].activityformat: not shown
+mod_assign_get_assignments courses[].assignments[].activityattachments: not shown
+mod_assign_get_assignments courses[].assignments[].timelimit: not shown
+mod_assign_get_assignments courses[].assignments[].submissionattachments: not shown
+mod_assign_get_assignments warnings: not shown
+mod_assign_get_submission_status gradingsummary: not shown
+mod_assign_get_submission_status lastattempt.submission: not shown
+mod_assign_get_submission_status lastattempt.teamsubmission.id: not shown
+mod_assign_get_submission_status lastattempt.teamsubmission.userid: not shown
+mod_assign_get_submission_status lastattempt.teamsubmission.attemptnumber: not shown
+mod_assign_get_submission_status lastattempt.teamsubmission.timecreated: not shown
+mod_assign_get_submission_status lastattempt.teamsubmission.timemodified: not shown
+mod_assign_get_submission_status lastattempt.teamsubmission.timestarted: not shown
+mod_assign_get_submission_status lastattempt.teamsubmission.groupid: not shown
+mod_assign_get_submission_status lastattempt.teamsubmission.assignment: not shown
+mod_assign_get_submission_status lastattempt.teamsubmission.latest: not shown
+mod_assign_get_submission_status lastattempt.teamsubmission.plugins: not shown
+mod_assign_get_submission_status lastattempt.teamsubmission.gradingstatus: not shown
+mod_assign_get_submission_status lastattempt.submissiongroup: not shown
+mod_assign_get_submission_status lastattempt.submissiongroupmemberswhoneedtosubmit: not shown
+mod_assign_get_submission_status lastattempt.submissionsenabled: not shown
+mod_assign_get_submission_status lastattempt.locked: not shown
+mod_assign_get_submission_status lastattempt.canedit: not shown
+mod_assign_get_submission_status lastattempt.caneditowner: not shown
+mod_assign_get_submission_status lastattempt.cansubmit: not shown
+mod_assign_get_submission_status lastattempt.timelimit: not shown
+mod_assign_get_submission_status lastattempt.blindmarking: not shown
+mod_assign_get_submission_status lastattempt.usergroups: not shown
+mod_assign_get_submission_status feedback: not shown
+mod_assign_get_submission_status previousattempts: not shown
+mod_assign_get_submission_status assignmentdata: not shown
+mod_assign_get_submission_status warnings: not shown
+gradereport_overview_get_course_grades grades[].courseid: null breaks get_grades
+gradereport_overview_get_course_grades grades[].grade: null breaks get_grades
+gradereport_overview_get_course_grades grades[].rawgrade: not shown
+gradereport_overview_get_course_grades warnings: not shown
+gradereport_user_get_grade_items usergrades[].courseid: not shown
+gradereport_user_get_grade_items usergrades[].courseidnumber: not shown
+gradereport_user_get_grade_items usergrades[].userid: not shown
+gradereport_user_get_grade_items usergrades[].userfullname: not shown
+gradereport_user_get_grade_items usergrades[].useridnumber: not shown
+gradereport_user_get_grade_items usergrades[].maxdepth: not shown
+gradereport_user_get_grade_items usergrades[].gradeitems[].id: not shown
+gradereport_user_get_grade_items usergrades[].gradeitems[].itemname: null breaks get_grades
+gradereport_user_get_grade_items usergrades[].gradeitems[].itemtype: not shown
+gradereport_user_get_grade_items usergrades[].gradeitems[].itemmodule: not shown
+gradereport_user_get_grade_items usergrades[].gradeitems[].iteminstance: not shown
+gradereport_user_get_grade_items usergrades[].gradeitems[].itemnumber: not shown
+gradereport_user_get_grade_items usergrades[].gradeitems[].idnumber: not shown
+gradereport_user_get_grade_items usergrades[].gradeitems[].categoryid: not shown
+gradereport_user_get_grade_items usergrades[].gradeitems[].outcomeid: not shown
+gradereport_user_get_grade_items usergrades[].gradeitems[].scaleid: not shown
+gradereport_user_get_grade_items usergrades[].gradeitems[].locked: not shown
+gradereport_user_get_grade_items usergrades[].gradeitems[].cmid: not shown
+gradereport_user_get_grade_items usergrades[].gradeitems[].weightraw: not shown
+gradereport_user_get_grade_items usergrades[].gradeitems[].weightformatted: not shown
+gradereport_user_get_grade_items usergrades[].gradeitems[].status: not shown
+gradereport_user_get_grade_items usergrades[].gradeitems[].graderaw: not shown
+gradereport_user_get_grade_items usergrades[].gradeitems[].gradedatesubmitted: not shown
+gradereport_user_get_grade_items usergrades[].gradeitems[].gradedategraded: not shown
+gradereport_user_get_grade_items usergrades[].gradeitems[].gradehiddenbydate: not shown
+gradereport_user_get_grade_items usergrades[].gradeitems[].gradeneedsupdate: not shown
+gradereport_user_get_grade_items usergrades[].gradeitems[].gradeishidden: not shown
+gradereport_user_get_grade_items usergrades[].gradeitems[].gradeislocked: not shown
+gradereport_user_get_grade_items usergrades[].gradeitems[].gradeisoverridden: not shown
+gradereport_user_get_grade_items usergrades[].gradeitems[].grademin: not shown
+gradereport_user_get_grade_items usergrades[].gradeitems[].grademax: not shown
+gradereport_user_get_grade_items usergrades[].gradeitems[].rangeformatted: not shown
+gradereport_user_get_grade_items usergrades[].gradeitems[].lettergradeformatted: not shown
+gradereport_user_get_grade_items usergrades[].gradeitems[].rank: not shown
+gradereport_user_get_grade_items usergrades[].gradeitems[].numusers: not shown
+gradereport_user_get_grade_items usergrades[].gradeitems[].averageformatted: not shown
+gradereport_user_get_grade_items usergrades[].gradeitems[].feedbackformat: not shown
+gradereport_user_get_grade_items warnings: not shown
+core_course_get_updates_since instances: not shown
+core_course_get_updates_since warnings: not shown
+mod_forum_get_forums_by_courses [].id: not shown
+mod_forum_get_forums_by_courses [].name: not shown
+mod_forum_get_forums_by_courses [].intro: not shown
+mod_forum_get_forums_by_courses [].introformat: not shown
+mod_forum_get_forums_by_courses [].introfiles: not shown
+mod_forum_get_forums_by_courses [].lang: not shown
+mod_forum_get_forums_by_courses [].duedate: not shown
+mod_forum_get_forums_by_courses [].cutoffdate: not shown
+mod_forum_get_forums_by_courses [].assessed: not shown
+mod_forum_get_forums_by_courses [].assesstimestart: not shown
+mod_forum_get_forums_by_courses [].assesstimefinish: not shown
+mod_forum_get_forums_by_courses [].scale: not shown
+mod_forum_get_forums_by_courses [].grade_forum: not shown
+mod_forum_get_forums_by_courses [].grade_forum_notify: not shown
+mod_forum_get_forums_by_courses [].maxbytes: not shown
+mod_forum_get_forums_by_courses [].maxattachments: not shown
+mod_forum_get_forums_by_courses [].forcesubscribe: not shown
+mod_forum_get_forums_by_courses [].trackingtype: not shown
+mod_forum_get_forums_by_courses [].rsstype: not shown
+mod_forum_get_forums_by_courses [].rssarticles: not shown
+mod_forum_get_forums_by_courses [].timemodified: not shown
+mod_forum_get_forums_by_courses [].warnafter: not shown
+mod_forum_get_forums_by_courses [].blockafter: not shown
+mod_forum_get_forums_by_courses [].blockperiod: not shown
+mod_forum_get_forums_by_courses [].completiondiscussions: not shown
+mod_forum_get_forums_by_courses [].completionreplies: not shown
+mod_forum_get_forums_by_courses [].completionposts: not shown
+mod_forum_get_forums_by_courses [].cmid: not shown
+mod_forum_get_forums_by_courses [].numdiscussions: not shown
+mod_forum_get_forums_by_courses [].cancreatediscussions: not shown
+mod_forum_get_forums_by_courses [].lockdiscussionafter: not shown
+mod_forum_get_forums_by_courses [].istracked: not shown
+mod_forum_get_forums_by_courses [].unreadpostscount: not shown
+mod_forum_get_forum_discussions discussions[].id: null breaks get_course_announcements
+mod_forum_get_forum_discussions discussions[].name: not shown
+mod_forum_get_forum_discussions discussions[].groupid: not shown
+mod_forum_get_forum_discussions discussions[].timemodified: not shown
+mod_forum_get_forum_discussions discussions[].usermodified: not shown
+mod_forum_get_forum_discussions discussions[].timestart: not shown
+mod_forum_get_forum_discussions discussions[].timeend: not shown
+mod_forum_get_forum_discussions discussions[].discussion: not shown
+mod_forum_get_forum_discussions discussions[].parent: not shown
+mod_forum_get_forum_discussions discussions[].userid: not shown
+mod_forum_get_forum_discussions discussions[].modified: not shown
+mod_forum_get_forum_discussions discussions[].mailed: not shown
+mod_forum_get_forum_discussions discussions[].subject: null breaks get_course_announcements
+mod_forum_get_forum_discussions discussions[].message: null breaks get_course_announcements
+mod_forum_get_forum_discussions discussions[].messageformat: not shown
+mod_forum_get_forum_discussions discussions[].messagetrust: not shown
+mod_forum_get_forum_discussions discussions[].messageinlinefiles: not shown
+mod_forum_get_forum_discussions discussions[].attachment: not shown
+mod_forum_get_forum_discussions discussions[].attachments: not shown
+mod_forum_get_forum_discussions discussions[].totalscore: not shown
+mod_forum_get_forum_discussions discussions[].mailnow: not shown
+mod_forum_get_forum_discussions discussions[].userfullname: null breaks get_course_announcements
+mod_forum_get_forum_discussions discussions[].usermodifiedfullname: not shown
+mod_forum_get_forum_discussions discussions[].userpictureurl: not shown
+mod_forum_get_forum_discussions discussions[].usermodifiedpictureurl: not shown
+mod_forum_get_forum_discussions discussions[].numreplies: not shown
+mod_forum_get_forum_discussions discussions[].numunread: not shown
+mod_forum_get_forum_discussions discussions[].pinned: not shown
+mod_forum_get_forum_discussions discussions[].locked: not shown
+mod_forum_get_forum_discussions discussions[].starred: not shown
+mod_forum_get_forum_discussions discussions[].canreply: not shown
+mod_forum_get_forum_discussions discussions[].canlock: not shown
+mod_forum_get_forum_discussions discussions[].canfavourite: not shown
+mod_forum_get_forum_discussions warnings: not shown
+core_completion_get_course_completion_status completionstatus: not shown
+core_completion_get_course_completion_status warnings: not shown
+core_calendar_get_calendar_events events: not shown
+core_calendar_get_calendar_events warnings: not shown
